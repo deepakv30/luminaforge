@@ -3,7 +3,7 @@
 # Run: pip install -r requirements.txt
 
 # UI
-gradio>=5.0
+gradio>=6.32
 
 # Core
 pyyaml>=6.0
@@ -18,7 +18,7 @@ diffusers>=0.30
 transformers
 accelerate
 safetensors
-Pillow>=10.0
+Pillow>=13.0.0
 
 # Optional but highly recommended for low VRAM
 # bitsandbytes  # 4bit/8bit quantization (Linux + CUDA)
