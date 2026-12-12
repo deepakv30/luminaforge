@@ -14,7 +14,7 @@ dependencies = [
   "httpx",
   "torch",
   "diffusers",
-  "Pillow",
+  "Pillow>=13.0.0",
   "moviepy",
   "soundfile",
 ]
