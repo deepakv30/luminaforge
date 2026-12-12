@@ -3,7 +3,7 @@
 # Run: pip install -r requirements.txt
 
 # UI
-gradio>=5.0
+gradio>=6.32
 
 # Core
 pyyaml>=6.0
